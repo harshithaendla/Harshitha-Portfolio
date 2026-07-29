@@ -1,0 +1,29 @@
+import "./Hero.css";
+
+function Hero() {
+  return (
+    <section id="hero" className="hero-section">
+      <div className="hero-content">
+        <h1>
+          Hi, I'm <span className="highlight">Harshitha 👋</span>
+        </h1>
+
+        <p className="tagline">
+          I am a passionate Web Developer from Bengaluru.
+        </p>
+
+        <div className="hero-buttons">
+          <a href="#projects" className="btn btn-primary">
+            View My Work
+          </a>
+
+          <a href="#contact" className="btn btn-secondary">
+            Contact Me
+          </a>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export default Hero;

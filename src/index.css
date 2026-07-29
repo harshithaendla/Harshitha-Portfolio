@@ -1,0 +1,62 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+:root {
+  --primary: #1b4f72;
+  --accent: #f18f01;
+  --text: #2c3e50;
+  --light: #f4f6f8;
+  --white: #ffffff;
+  --font-main: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+  font-family: var(--font-main);
+  color: var(--text);
+  line-height: 1.6;
+  background-color: #ffffff;
+}
+/* Theme Toggle Button */
+.theme-toggle {
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.1);
+}
+
+/* Dark Theme */
+.dark-theme {
+  background-color: #121212;
+  color: white;
+}
+
+.dark-theme section {
+  background-color: #121212;
+  color: white;
+}
+
+.dark-theme .about,
+.dark-theme .skills,
+.dark-theme .projects,
+.dark-theme .contact {
+  background-color: #1b1b1b;
+}
+
+.dark-theme .project-card {
+  background-color: #2a2a2a;
+  color: white;
+}
+
+.dark-theme input,
+.dark-theme textarea {
+  background-color: #2a2a2a;
+  color: white;
+  border: 1px solid #555;
+}
