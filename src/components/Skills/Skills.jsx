@@ -6,6 +6,8 @@ function Skills() {
     "CSS",
     "JavaScript",
     "React",
+    "C Programming",
+    "Python"
   ];
 
   return (

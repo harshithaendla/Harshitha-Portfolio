@@ -9,7 +9,7 @@ function Hero() {
         </h1>
 
         <p className="tagline">
-          I am a passionate Web Developer from Bengaluru.
+          I am a passionate AIML student and aspiring web developer, turning ideas into meaningful digital experiences
         </p>
 
         <div className="hero-buttons">
